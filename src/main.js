@@ -2,7 +2,7 @@ import '@fontsource-variable/jetbrains-mono'
 import '@fortawesome/fontawesome-free/css/all.min.css'
 import './style.css'
 import { PAGES, VIEWS, layout } from './views.js'
-import { reveal, transition, petals } from './effects.js'
+import { reveal, transition } from './effects.js'
 import { askRole } from './gate.js'
 import { openPalette } from './palette.js'
 
@@ -86,7 +86,6 @@ try {
   app.saved = app.content = await response.json()
   app.page = route()
   app.render()
-  petals()
   await enter()
 } catch (error) {
   console.error(error)
