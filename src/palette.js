@@ -6,7 +6,7 @@ export function openPalette(content) {
   if (document.querySelector('dialog[open]')) return
   const items = [
     ...PAGES.map((p) => ({ label: p.label, hint: 'trang', url: href(p.id) })),
-    ...content.portfolio.projects.map((p) => ({ label: p.name, hint: 'project', url: p.links[0]?.url })),
+    ...content.portfolio.projects.map((p) => ({ label: p.name, hint: 'project', url: p.links[0]?.url ?? href('portfolio') })),
   ].filter((i) => i.url)
 
   openModal(`<input type="search" placeholder="Tìm trang, project..." aria-label="Tìm nhanh" /><ul></ul>`, {

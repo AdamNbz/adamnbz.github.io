@@ -10,7 +10,7 @@
     "pronouns": "he/his/him",
     "role": "Game Developer",
     "avatar": "images/avt.png",
-    "bio": "Former Game Development Intern at Garena and fourth-year student at UIT, VNU-HCM. I build 2D games, gameplay systems and browser-based 3D experiences with Unity, C#, C++ and JavaScript.",
+    "bio": "Former Game Development Intern at Garena and fourth-year student at UIT, VNU-HCM. I build 2D games, gameplay systems and browser-based 3D experiences with Unity, Godot, Roblox, C#, C++ and JavaScript.",
     "socials": [
       {
         "label": "GitHub",
@@ -48,8 +48,8 @@
       },
       {
         "icon": "fa-solid fa-cubes",
-        "title": "Unity & Craftland",
-        "description": "2D games in Unity and user-generated content on Free Fire Craftland, with UI, audio and animation."
+        "title": "Unity, Godot & Roblox",
+        "description": "2D and 3D games in Unity and Godot, plus user-generated content on Roblox and Free Fire Craftland."
       },
       {
         "icon": "fa-solid fa-cube",
@@ -100,6 +100,58 @@
     "intro": "Games and interactive experiences I've built.",
     "projects": [
       {
+        "name": "Foxy Pirate: The Isle of Secret",
+        "date": "Oct 2026 - Present",
+        "description": "Pirate action-adventure with hand-drawn 2D characters in a 3D world: dash combat, five weapon types, bosses, crafting and base repair. Team project, in development.",
+        "tags": [
+          "Godot",
+          "GDScript",
+          "2D in 3D",
+          "Team"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/Naathan404/foxy-pirate-the-isle-of-secrets"
+          }
+        ],
+        "image": "images/games/foxy-pirate.jpg",
+        "featured": true
+      },
+      {
+        "name": "Nightmatro",
+        "date": "Oct 2026 - Present",
+        "description": "Co-op horror game on Roblox for 1-4 players: escape through metro stations and generated rooms while avoiding entities. Team project, in development.",
+        "tags": [
+          "Roblox",
+          "Luau",
+          "Rojo",
+          "Co-op Horror"
+        ],
+        "links": [],
+        "image": "",
+        "featured": true
+      },
+      {
+        "name": "Đậu Đậu The Maze Escapist 2.0",
+        "date": "June 2026 - July 2026",
+        "description": "Puzzle-adventure game celebrating the 20th anniversary of UIT: swipe to guide the mascot Đậu Đậu through labyrinths to school. Team project.",
+        "tags": [
+          "Unity",
+          "C#",
+          "Puzzle",
+          "Team"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/BuiBachNguyen/TheMazeEscapist2.0"
+          }
+        ],
+        "image": "",
+        "featured": true
+      },
+      {
         "name": "Tile Adventure Lite",
         "date": "May 2026",
         "description": "Match-3 puzzle in Unity with 10 progressive levels, dynamic board generation and a 7-slot rack system.",
@@ -116,7 +168,7 @@
           }
         ],
         "image": "",
-        "featured": true
+        "featured": false
       },
       {
         "name": "Minecraft Three.js",
@@ -134,7 +186,7 @@
           }
         ],
         "image": "",
-        "featured": true
+        "featured": false
       },
       {
         "name": "Celeste 2D Lite",
@@ -172,7 +224,7 @@
           }
         ],
         "image": "",
-        "featured": true
+        "featured": false
       },
       {
         "name": "Super Space Astronaut 2D",
@@ -266,6 +318,49 @@
     ],
     "projects": [
       {
+        "name": "Foxy Pirate: The Isle of Secret",
+        "date": "Oct 2026 - Present",
+        "subtitle": "",
+        "links": [
+          {
+            "label": "github.com/Naathan404/foxy-pirate-the-isle-of-secrets",
+            "url": "https://github.com/Naathan404/foxy-pirate-the-isle-of-secrets"
+          }
+        ],
+        "bullets": [
+          "Pirate action-adventure with hand-drawn 2D characters in a 3D world: dash combat, five weapon types, bosses, crafting and base repair. Team project, in development.",
+          "Tech Stack: Godot, GDScript",
+          "Role: Game Developer in a team; built the charm system and its visual effects, and worked on audio, quest board, fast travel and game settings"
+        ]
+      },
+      {
+        "name": "Nightmatro",
+        "date": "Oct 2026 - Present",
+        "subtitle": "",
+        "links": [],
+        "bullets": [
+          "Co-op horror game on Roblox for 1-4 players: escape through metro stations and generated rooms while avoiding entities. Team project, in development.",
+          "Tech Stack: Roblox Studio, Luau, Rojo",
+          "Role: Game Developer in a team; set up the project structure, wrote the development conventions and handled branch merges"
+        ]
+      },
+      {
+        "name": "Đậu Đậu The Maze Escapist 2.0",
+        "date": "June 2026 - July 2026",
+        "subtitle": "",
+        "links": [
+          {
+            "label": "github.com/BuiBachNguyen/TheMazeEscapist2.0",
+            "url": "https://github.com/BuiBachNguyen/TheMazeEscapist2.0"
+          }
+        ],
+        "bullets": [
+          "Puzzle-adventure game celebrating the 20th anniversary of UIT: swipe to guide the mascot Đậu Đậu through labyrinths to school. Team project.",
+          "Tech Stack: Unity, C#, ScriptableObjects",
+          "Role: Game Developer in a team of 6; implemented the terrain rotation mechanic and built levels that use it"
+        ]
+      },
+      {
         "name": "Tile Adventure Lite",
         "date": "May 2026 - May 2026",
         "subtitle": "",
@@ -337,7 +432,9 @@
           "C++",
           "C#",
           "Python",
-          "JavaScript"
+          "JavaScript",
+          "GDScript",
+          "Luau"
         ]
       },
       {
@@ -351,7 +448,9 @@
           "Level Design Support",
           "UI Implementation",
           "Audio Integration",
-          "Animation Handling"
+          "Animation Handling",
+          "Godot",
+          "Roblox Studio"
         ]
       },
       {
