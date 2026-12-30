@@ -1,0 +1,531 @@
+{
+  "site": {
+    "brand": "nbzzz",
+    "footer": "Made with 💖 by nbzzz",
+    "footerUrl": "https://github.com/AdamNbz"
+  },
+  "profile": {
+    "name": "Nguyễn Võ Ngọc Bảo",
+    "handle": "nbzlovecp",
+    "pronouns": "he/his/him",
+    "role": "Game Developer",
+    "avatar": "images/avt.png",
+    "bio": "Game Development Intern at Garena and fourth-year student at UIT, VNU-HCM. I build 2D games, gameplay systems and browser-based 3D experiences with Unity, C#, C++ and JavaScript.",
+    "socials": [
+      {
+        "label": "GitHub",
+        "icon": "fa-brands fa-github",
+        "url": "https://github.com/AdamNbz"
+      },
+      {
+        "label": "Twitter",
+        "icon": "fa-brands fa-twitter",
+        "url": "https://twitter.com/nbzzz_in_uit"
+      },
+      {
+        "label": "Facebook",
+        "icon": "fa-brands fa-facebook",
+        "url": "https://facebook.com/adamng.0210"
+      },
+      {
+        "label": "Instagram",
+        "icon": "fa-brands fa-instagram",
+        "url": "https://instagram.com/adamng.0210"
+      },
+      {
+        "label": "Spotify",
+        "icon": "fa-brands fa-spotify",
+        "url": "https://open.spotify.com/user/313glafq2esrdmg3gucncii2qeji?si=d37c69d9b20c4cf7"
+      }
+    ]
+  },
+  "home": {
+    "expertise": [
+      {
+        "icon": "fa-solid fa-gamepad",
+        "title": "Gameplay Programming",
+        "description": "Player controls, game mechanics, level systems, progress tracking and scene flow."
+      },
+      {
+        "icon": "fa-solid fa-cubes",
+        "title": "Unity & Craftland",
+        "description": "2D games in Unity and user-generated content on Free Fire Craftland, with UI, audio and animation."
+      },
+      {
+        "icon": "fa-solid fa-cube",
+        "title": "3D & Web Graphics",
+        "description": "Browser-based 3D with Three.js and WebGL: camera controls, textures and block interaction."
+      }
+    ],
+    "contact": "I'm looking for a Fresher position in Game Development. Feel free to reach out.",
+    "email": "contact.adamnguyen@gmail.com"
+  },
+  "about": {
+    "paragraphs": [
+      "I'm Bảo, a Game Developer and fourth-year dual-degree student at the University of Information Technology (UIT), VNU-HCM.",
+      "I'm currently a Game Development Intern in Garena's Regional Craftland Team, designing and developing game experiences on the Free Fire Craftland platform.",
+      "I care about gameplay programming, clean code architecture, debugging, performance optimization and building polished player experiences through iterative development."
+    ],
+    "facts": [
+      {
+        "label": "Now",
+        "value": "Game Development Intern @ Garena"
+      },
+      {
+        "label": "University",
+        "value": "UIT - VNU-HCM (2023 - Present)"
+      },
+      {
+        "label": "Location",
+        "value": "Ho Chi Minh City, Vietnam"
+      },
+      {
+        "label": "Languages",
+        "value": "Vietnamese (native), English (IELTS 6.5)"
+      },
+      {
+        "label": "Club",
+        "value": "UIT GamApp Studios"
+      }
+    ],
+    "interests": [
+      "🎲 Game Development",
+      "🎮 Gaming",
+      "🧩 Competitive Programming",
+      "🎵 Music",
+      "📚 Reading"
+    ]
+  },
+  "portfolio": {
+    "intro": "Games and interactive experiences I've built.",
+    "projects": [
+      {
+        "name": "Tile Adventure Lite",
+        "date": "May 2026",
+        "description": "Match-3 puzzle in Unity with 10 progressive levels, dynamic board generation and a 7-slot rack system.",
+        "tags": [
+          "C#",
+          "Unity",
+          "ScriptableObjects",
+          "MVC"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/AdamNbz/Tile-Adventure-Lite"
+          }
+        ],
+        "image": "",
+        "featured": true
+      },
+      {
+        "name": "Minecraft Three.js",
+        "date": "May 2026",
+        "description": "Browser-based 3D voxel world with random map generation, player movement and block placement/destruction.",
+        "tags": [
+          "JavaScript",
+          "Three.js",
+          "WebGL"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/AdamNbz/minecraft-three-js"
+          }
+        ],
+        "image": "",
+        "featured": true
+      },
+      {
+        "name": "Celeste 2D Lite",
+        "date": "Sept 2025 - Jan 2026",
+        "description": "2D PC platformer inspired by Celeste: dash, wall climbing, wall jump, coyote time and jump buffering.",
+        "tags": [
+          "C#",
+          "Unity"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/AdamNbz/celeste-2d-pc-version"
+          },
+          {
+            "label": "Play",
+            "url": "https://adamnbz.itch.io/celeste-lite-2d"
+          }
+        ],
+        "image": "images/games/celeste-lite-2d.jpg",
+        "featured": true
+      },
+      {
+        "name": "Super Mario Bros 2D",
+        "date": "Sept 2025 - Oct 2025",
+        "description": "Classic side-scrolling platformer re-built in Unity as a solo project.",
+        "tags": [
+          "C#",
+          "Unity"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/AdamNbz/super-mario-bros-2d"
+          }
+        ],
+        "image": "",
+        "featured": true
+      },
+      {
+        "name": "Super Space Astronaut 2D",
+        "date": "",
+        "description": "A simple 2D platformer game.",
+        "tags": [
+          "2D",
+          "Platformer"
+        ],
+        "links": [
+          {
+            "label": "Play",
+            "url": "https://adamnbz.itch.io/super-space-stronaut-2d"
+          }
+        ],
+        "image": "images/games/super-space-stronaut-2d.jpg",
+        "featured": false
+      },
+      {
+        "name": "Space Blaster 2D",
+        "date": "",
+        "description": "A simple 2D shooter game.",
+        "tags": [
+          "2D",
+          "Shooter"
+        ],
+        "links": [
+          {
+            "label": "Play",
+            "url": "https://adamnbz.itch.io/space-blaster-2d"
+          }
+        ],
+        "image": "images/games/space-blaster-2d.jpg",
+        "featured": false
+      },
+      {
+        "name": "Roll-A-Ball 3D",
+        "date": "",
+        "description": "A 3D roll-a-ball platformer.",
+        "tags": [
+          "3D",
+          "Platformer"
+        ],
+        "links": [
+          {
+            "label": "Play",
+            "url": "https://adamnbz.itch.io/roll-a-ball-3d"
+          }
+        ],
+        "image": "images/games/roll-a-ball-3d.jpg",
+        "featured": false
+      }
+    ]
+  },
+  "cv": {
+    "name": "Nguyễn Võ Ngọc Bảo",
+    "headline": "Game Developer | VNU-HCM UIT Student",
+    "avatar": "images/nbzzz.jpg",
+    "contact": {
+      "email": "contact.adamnguyen@gmail.com",
+      "phone": "(+84) 329 501 759",
+      "github": "https://github.com/AdamNbz",
+      "linkedin": "https://linkedin.com/in/bao-nguyen-nbz",
+      "website": "https://adamnbz.github.io/",
+      "location": "Ho Chi Minh City, Vietnam"
+    },
+    "summary": "Fourth-year dual-degree student at VNUHCM-UIT seeking a Fresher position in Game Development. Skilled in C#, Unity, C++, & JavaScript, with hands-on experience developing 2D games, gameplay systems, & browser-based 3D interactive experiences. Experienced in implementing player controls, game logic, level systems, UI, audio, animations, scene flow, progress tracking, & basic 3D interaction. Passionate about gameplay programming, clean code architecture, debugging, performance optimization, & building polished player experiences through iterative development.",
+    "education": [
+      {
+        "name": "VNUHCM - University of Information Technology",
+        "date": "Oct 2023 - Present",
+        "subtitle": "B.Sc. student in Information Systems & Computer Science",
+        "bullets": [
+          "Current GPA: 3.1/4.0"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "name": "Garena",
+        "date": "July 2026 - Present",
+        "subtitle": "Game Development Intern, Regional Craftland Team · Free Fire Craftland Platform",
+        "links": [],
+        "bullets": [
+          "Design and develop creative game experiences on the Free Fire Craftland platform, turning gameplay ideas into interactive user-generated content for players.",
+          "Implement gameplay logic, test game features, optimize performance, and debug issues to ensure smooth, stable, and engaging player experiences.",
+          "Collaborate in an iterative development workflow by improving existing features, fixing bugs, and supporting regular content updates.",
+          "Apply object-oriented programming, version control, game design thinking, and teamwork practices in a production-oriented game development environment."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Tile Adventure Lite",
+        "date": "May 2026 - May 2026",
+        "subtitle": "",
+        "links": [
+          {
+            "label": "github.com/AdamNbz/Tile-Adventure-Lite",
+            "url": "https://github.com/AdamNbz/Tile-Adventure-Lite"
+          }
+        ],
+        "bullets": [
+          "Developed a match-3 puzzle game in Unity where players clear tile boards by selecting exposed tiles and matching identical icons in groups of three.",
+          "Technologies: C#, Unity, ScriptableObjects, MVC Architecture.",
+          "Role: Game Developer; implemented 10 progressive levels, dynamic board generation, tile exposure detection, 7-slot rack system, automatic match detection, win/lose logic, scene-based navigation, audio feedback, animations, and progress tracking."
+        ]
+      },
+      {
+        "name": "Minecraft Three.js",
+        "date": "May 2026 - May 2026",
+        "subtitle": "",
+        "links": [
+          {
+            "label": "github.com/AdamNbz/minecraft-three-js",
+            "url": "https://github.com/AdamNbz/minecraft-three-js"
+          }
+        ],
+        "bullets": [
+          "Built a browser-based 3D voxel world inspired by Minecraft, applying computer graphics concepts to create an interactive block-based environment.",
+          "Technologies: JavaScript, Three.js, WebGL.",
+          "Role: Game Developer; implemented 3D world rendering, random map generation, player movement, block placement/destruction, camera controls, texture handling, and basic tool-based block interaction."
+        ]
+      },
+      {
+        "name": "Celeste 2D Lite",
+        "date": "Sept 2025 - Jan 2026",
+        "subtitle": "",
+        "links": [
+          {
+            "label": "github.com/AdamNbz/celeste-2d-pc-version",
+            "url": "https://github.com/AdamNbz/celeste-2d-pc-version"
+          }
+        ],
+        "bullets": [
+          "Developed a 2D PC platformer in Unity inspired by Celeste, focusing on responsive character control and polished gameplay feel.",
+          "Technologies: C#, Unity.",
+          "Role: Game Developer; implemented core platformer mechanics including movement, jumping, directional dash, wall climbing, wall jump, coyote time, and jump buffering, while also contributing to save/checkpoint systems, UI, audio, and visual effects."
+        ]
+      },
+      {
+        "name": "Super Mario Bros 2D",
+        "date": "Sept 2025 - Oct 2025",
+        "subtitle": "",
+        "links": [
+          {
+            "label": "github.com/AdamNbz/super-mario-bros-2d",
+            "url": "https://github.com/AdamNbz/super-mario-bros-2d"
+          }
+        ],
+        "bullets": [
+          "Re-built a 2D platformer game in Unity inspired by Super Mario Bros, recreating classic side-scrolling gameplay for PC.",
+          "Technologies: C#, Unity.",
+          "Role: Solo Game Developer; developed gameplay logic, player controls, and core platformer systems in Unity."
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "name": "Programming Languages",
+        "items": [
+          "C++",
+          "C#",
+          "Python",
+          "JavaScript"
+        ]
+      },
+      {
+        "name": "Game Development",
+        "items": [
+          "Unity",
+          "Free Fire Craftland",
+          "Gameplay Programming",
+          "Game Mechanics",
+          "Player Controls",
+          "Level Design Support",
+          "UI Implementation",
+          "Audio Integration",
+          "Animation Handling"
+        ]
+      },
+      {
+        "name": "Software Design",
+        "items": [
+          "Object-Oriented Programming",
+          "MVC Architecture",
+          "ScriptableObjects",
+          "Event-Based Communication",
+          "Scene Management"
+        ]
+      },
+      {
+        "name": "Graphics & Web",
+        "items": [
+          "Three.js",
+          "WebGL",
+          "3D Interaction",
+          "Texture Handling",
+          "Camera Controls"
+        ]
+      },
+      {
+        "name": "Tools",
+        "items": [
+          "Visual Studio",
+          "Git",
+          "GitHub"
+        ]
+      },
+      {
+        "name": "Soft Skills",
+        "items": [
+          "Teamwork",
+          "Communication",
+          "Problem Solving",
+          "Adaptability"
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "flag": "🇻🇳",
+        "name": "Vietnamese",
+        "level": "Native speaker"
+      },
+      {
+        "flag": "🇬🇧",
+        "name": "English",
+        "level": "Fluent, 6.5 IELTS"
+      }
+    ],
+    "awards": [
+      {
+        "title": "Consolation Prize - Devo SE Challenge 2026",
+        "detail": "University Competition",
+        "date": "May 2026"
+      },
+      {
+        "title": "Consolation Prize - SEAPP 2025",
+        "detail": "University Competition",
+        "date": "Dec 2025"
+      },
+      {
+        "title": "Honorable Mention - ICPC Vietnam National Round",
+        "detail": "Informatics Olympiad, National",
+        "date": "Nov 2025"
+      },
+      {
+        "title": "Honorable Mention - ICPC Vietnam National Round",
+        "detail": "Informatics Olympiad, National",
+        "date": "Sept 2024"
+      }
+    ],
+    "activities": [
+      {
+        "name": "UIT GamApp Studios Club",
+        "role": "Member - Development Team",
+        "date": "Oct 2024 - Present",
+        "bullets": [
+          "Member of the Development Team; gained software development experience through team-based projects, improving planning, communication, & implementation skills."
+        ]
+      }
+    ],
+    "interests": [
+      "🎲 Game Development",
+      "🎮 Gaming",
+      "🧩 Competitive Programming",
+      "🎵 Music",
+      "📚 Reading"
+    ],
+    "downloads": [
+      {
+        "label": "Download CV (PDF)",
+        "file": "materials/NguyenVoNgocBao_CV_GameDevFresher.pdf"
+      }
+    ]
+  },
+  "achievements": {
+    "intro": "A collection of my accomplishments and recognitions",
+    "items": [
+      {
+        "year": "2026",
+        "badge": "🎖️ Consolation Prize",
+        "title": "Devo SE Challenge 2026",
+        "category": "University Competition",
+        "icon": "fa-solid fa-award",
+        "description": "Achieved a Consolation Prize in the Devo SE Challenge 2026 at university level.",
+        "tags": [
+          "Software Engineering"
+        ],
+        "featured": false
+      },
+      {
+        "year": "2025",
+        "badge": "🎖️ Consolation Prize",
+        "title": "SEAPP Competition",
+        "category": "University Competition",
+        "icon": "fa-solid fa-award",
+        "description": "Achieved a Consolation Prize in the SEAPP (Software Engineering Application) 2025 competition at university level.",
+        "tags": [
+          "Software Engineering",
+          "Team Project"
+        ],
+        "featured": true
+      },
+      {
+        "year": "2025",
+        "badge": "🏅 Honorable Mention",
+        "title": "ICPC Vietnam National Round",
+        "category": "National Level",
+        "icon": "fa-solid fa-star",
+        "description": "Received Honorable Mention at the ICPC (International Collegiate Programming Contest) Vietnam National Round 2025.",
+        "tags": [
+          "ICPC",
+          "National",
+          "Competitive Programming",
+          "Algorithm",
+          "Problem Solving",
+          "Teamwork"
+        ],
+        "featured": false
+      },
+      {
+        "year": "2025",
+        "badge": "🥉 Third Prize",
+        "title": "La Grande Finale 2025 - Starter Bracket",
+        "category": "Informatics Olympiad",
+        "icon": "fa-solid fa-medal",
+        "description": "Competed in the prestigious La Grande Finale 2025 programming competition and achieved Third Prize in the Starter Bracket division.",
+        "tags": [
+          "Competitive Programming",
+          "Algorithm",
+          "Problem Solving"
+        ],
+        "featured": false
+      },
+      {
+        "year": "2024",
+        "badge": "🏅 Honorable Mention",
+        "title": "ICPC Vietnam National Round",
+        "category": "National Level",
+        "icon": "fa-solid fa-star",
+        "description": "Achieved Honorable Mention at the ICPC Vietnam National Round 2024, demonstrating strong problem-solving skills.",
+        "tags": [
+          "ICPC",
+          "National",
+          "Competitive Programming",
+          "Algorithm",
+          "Problem Solving",
+          "Teamwork"
+        ],
+        "featured": false
+      }
+    ]
+  }
+}

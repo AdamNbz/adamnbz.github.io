@@ -1,0 +1,23 @@
+# dependencies & build output
+node_modules/
+dist/
+.vite/
+coverage/
+
+# secrets (never commit tokens)
+.env
+.env.*
+*.pem
+
+# logs
+*.log
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# local tooling
+.claude/
