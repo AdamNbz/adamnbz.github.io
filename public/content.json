@@ -126,7 +126,8 @@
           "Roblox",
           "Luau",
           "Rojo",
-          "Co-op Horror"
+          "Co-op Horror",
+          "Project Manager"
         ],
         "links": [
           {
@@ -351,7 +352,7 @@
         "bullets": [
           "Co-op horror game on Roblox for 1-4 players: escape through metro stations and generated rooms while avoiding entities. Team project, in development.",
           "Tech Stack: Roblox Studio, Luau, Rojo",
-          "Role: Game Developer in a team; set up the project structure, wrote the development conventions and handled branch merges"
+          "Role: Project Manager"
         ]
       },
       {
