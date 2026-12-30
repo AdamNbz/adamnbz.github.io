@@ -10,7 +10,7 @@
     "pronouns": "he/his/him",
     "role": "Game Developer",
     "avatar": "images/uploads/1798624375007-nbzzz.jpg",
-    "bio": "Former Game Development Intern at Garena and fourth-year student at UIT, VNU-HCM. I build 2D games, gameplay systems and browser-based 3D experiences with Unity, Godot, Roblox, C#, C++ and JavaScript.",
+    "bio": "Fourth-year student at UIT, VNU-HCM. I build 2D games, gameplay systems and browser-based 3D experiences with Unity, Godot, Roblox, C#, C++ and JavaScript.",
     "socials": [
       {
         "label": "GitHub",
@@ -68,10 +68,6 @@
       "I care about gameplay programming, clean code architecture, debugging, performance optimization and building polished player experiences through iterative development."
     ],
     "facts": [
-      {
-        "label": "Internship",
-        "value": "Game Development Intern @ Garena (Jul - Dec 2026)"
-      },
       {
         "label": "University",
         "value": "UIT - VNU-HCM (2023 - Present)"
