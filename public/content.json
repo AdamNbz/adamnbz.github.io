@@ -10,7 +10,7 @@
     "pronouns": "he/his/him",
     "role": "Game Developer",
     "avatar": "images/avt.png",
-    "bio": "Game Development Intern at Garena and fourth-year student at UIT, VNU-HCM. I build 2D games, gameplay systems and browser-based 3D experiences with Unity, C#, C++ and JavaScript.",
+    "bio": "Former Game Development Intern at Garena and fourth-year student at UIT, VNU-HCM. I build 2D games, gameplay systems and browser-based 3D experiences with Unity, C#, C++ and JavaScript.",
     "socials": [
       {
         "label": "GitHub",
@@ -63,13 +63,13 @@
   "about": {
     "paragraphs": [
       "I'm Bảo, a Game Developer and fourth-year dual-degree student at the University of Information Technology (UIT), VNU-HCM.",
-      "I'm currently a Game Development Intern in Garena's Regional Craftland Team, designing and developing game experiences on the Free Fire Craftland platform.",
+      "From July to December 2026 I was a Game Development Intern in Garena's Regional Craftland Team, designing and developing game experiences on the Free Fire Craftland platform.",
       "I care about gameplay programming, clean code architecture, debugging, performance optimization and building polished player experiences through iterative development."
     ],
     "facts": [
       {
-        "label": "Now",
-        "value": "Game Development Intern @ Garena"
+        "label": "Internship",
+        "value": "Game Development Intern @ Garena (Jul - Dec 2026)"
       },
       {
         "label": "University",
@@ -253,14 +253,14 @@
     "experience": [
       {
         "name": "Garena",
-        "date": "July 2026 - Present",
+        "date": "July 2026 - Dec 2026",
         "subtitle": "Game Development Intern, Regional Craftland Team · Free Fire Craftland Platform",
         "links": [],
         "bullets": [
-          "Design and develop creative game experiences on the Free Fire Craftland platform, turning gameplay ideas into interactive user-generated content for players.",
-          "Implement gameplay logic, test game features, optimize performance, and debug issues to ensure smooth, stable, and engaging player experiences.",
-          "Collaborate in an iterative development workflow by improving existing features, fixing bugs, and supporting regular content updates.",
-          "Apply object-oriented programming, version control, game design thinking, and teamwork practices in a production-oriented game development environment."
+          "Designed and developed creative game experiences on the Free Fire Craftland platform, turning gameplay ideas into interactive user-generated content for players.",
+          "Implemented gameplay logic, tested game features, optimized performance, and debugged issues to ensure smooth, stable, and engaging player experiences.",
+          "Collaborated in an iterative development workflow by improving existing features, fixing bugs, and supporting regular content updates.",
+          "Applied object-oriented programming, version control, game design thinking, and teamwork practices in a production-oriented game development environment."
         ]
       }
     ],
