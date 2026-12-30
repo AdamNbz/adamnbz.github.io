@@ -517,7 +517,7 @@
     "awards": [
       {
         "title": "1st Prize - SEAPP 2026",
-        "detail": "University Competition",
+        "detail": "University Competition, Game Category",
         "date": "2026"
       },
       {
@@ -527,7 +527,7 @@
       },
       {
         "title": "Consolation Prize - SEAPP 2025",
-        "detail": "University Competition",
+        "detail": "University Competition, Application Category",
         "date": "Dec 2025"
       },
       {
@@ -572,11 +572,12 @@
         "year": "2026",
         "badge": "🥇 1st Prize",
         "title": "SEAPP 2026",
-        "category": "University Competition",
+        "category": "University Competition - Game Category",
         "icon": "fa-solid fa-trophy",
-        "description": "Achieved 1st Prize in the SEAPP (Software Engineering Application) 2026 competition at university level.",
+        "description": "Achieved 1st Prize in the Game category of SEAPP 2026 with a team project.",
         "tags": [
-          "Software Engineering"
+          "Game Development",
+          "Team Project"
         ],
         "featured": true
       },
@@ -596,9 +597,9 @@
         "year": "2025",
         "badge": "🎖️ Consolation Prize",
         "title": "SEAPP Competition",
-        "category": "University Competition",
+        "category": "University Competition - Application Category",
         "icon": "fa-solid fa-award",
-        "description": "Achieved a Consolation Prize in the SEAPP (Software Engineering Application) 2025 competition at university level.",
+        "description": "Achieved a Consolation Prize in the Application category of the SEAPP 2025 competition at university level.",
         "tags": [
           "Software Engineering",
           "Team Project"
