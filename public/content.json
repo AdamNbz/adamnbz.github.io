@@ -63,6 +63,8 @@
   "about": {
     "paragraphs": [
       "I'm Bảo, a Game Developer and fourth-year dual-degree student at the University of Information Technology (UIT), VNU-HCM.",
+      "I love turning gameplay ideas into mechanics that feel good to play: tight platforming with dash, wall jump, coyote time and jump buffering in Celeste 2D Lite, a charm system and its visual effects in Foxy Pirate, and terrain rotation puzzles in Đậu Đậu The Maze Escapist 2.0.",
+      "I build across Unity, Godot and Roblox, from solo projects to team productions where I have worked as both developer and Project Manager. I won 1st Prize in the Game category at SEAPP 2026 with a team project, and my competitive programming background helps me write clean, efficient gameplay code.",
       "I care about gameplay programming, clean code architecture, debugging, performance optimization and building polished player experiences through iterative development."
     ],
     "facts": [
