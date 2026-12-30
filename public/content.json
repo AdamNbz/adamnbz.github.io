@@ -128,7 +128,12 @@
           "Rojo",
           "Co-op Horror"
         ],
-        "links": [],
+        "links": [
+          {
+            "label": "Play on Roblox",
+            "url": "https://www.roblox.com/share?code=11491b0930286244953c3cf3852c8831&type=ExperienceDetails&stamp=1798623822112"
+          }
+        ],
         "image": "",
         "featured": true
       },
@@ -337,7 +342,12 @@
         "name": "Nightmatro",
         "date": "Oct 2026 - Present",
         "subtitle": "",
-        "links": [],
+        "links": [
+          {
+            "label": "Play on Roblox",
+            "url": "https://www.roblox.com/share?code=11491b0930286244953c3cf3852c8831&type=ExperienceDetails&stamp=1798623822112"
+          }
+        ],
         "bullets": [
           "Co-op horror game on Roblox for 1-4 players: escape through metro stations and generated rooms while avoiding entities. Team project, in development.",
           "Tech Stack: Roblox Studio, Luau, Rojo",

@@ -69,7 +69,7 @@ const entries = (items) =>
     <article class="entry">
       <div class="row"><h3>${esc(e.name)}</h3><span class="date">${esc(e.date)}</span></div>
       ${e.subtitle || e.role ? `<p class="subtitle">${esc(e.subtitle || e.role)}</p>` : ''}
-      ${e.links?.length ? `<div class="links">${list(e.links, (l) => link(l.url, `${icon('fa-brands fa-github')} ${esc(l.label)}`))}</div>` : ''}
+      ${e.links?.length ? `<div class="links">${list(e.links, (l) => link(l.url, `${icon(/github\.com/i.test(l.url) ? 'fa-brands fa-github' : 'fa-solid fa-arrow-up-right-from-square')} ${esc(l.label)}`))}</div>` : ''}
       ${e.bullets?.length ? `<ul>${list(e.bullets, (b) => `<li>${esc(b).replace(/^(Tech Stack|Technologies|Role|Current GPA):/, '<strong>$1:</strong>')}</li>`)}</ul>` : ''}
     </article>`)
 
