@@ -516,6 +516,11 @@
     ],
     "awards": [
       {
+        "title": "1st Prize - SEAPP 2026",
+        "detail": "University Competition",
+        "date": "2026"
+      },
+      {
         "title": "Consolation Prize - Devo SE Challenge 2026",
         "detail": "University Competition",
         "date": "May 2026"
@@ -565,6 +570,18 @@
     "items": [
       {
         "year": "2026",
+        "badge": "🥇 1st Prize",
+        "title": "SEAPP 2026",
+        "category": "University Competition",
+        "icon": "fa-solid fa-trophy",
+        "description": "Achieved 1st Prize in the SEAPP (Software Engineering Application) 2026 competition at university level.",
+        "tags": [
+          "Software Engineering"
+        ],
+        "featured": true
+      },
+      {
+        "year": "2026",
         "badge": "🎖️ Consolation Prize",
         "title": "Devo SE Challenge 2026",
         "category": "University Competition",
@@ -586,7 +603,7 @@
           "Software Engineering",
           "Team Project"
         ],
-        "featured": true
+        "featured": false
       },
       {
         "year": "2025",
